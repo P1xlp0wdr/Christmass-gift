@@ -319,7 +319,7 @@ function startIntro() {
   },
   {
    src: "images/4.jpeg",
-   duration: 300
+   duration: 600
   },
  ];
 
