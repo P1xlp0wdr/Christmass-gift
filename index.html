@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+          name="viewport"
+          content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Secret Gift</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- LOGIN SCREEN -->
+
+<section id="loginScreen" class="screen">
+
+  <img
+          id="loginBackground"
+          class="login-background"
+          src="images/1.jpeg"
+          alt=""
+  >
+
+  <img
+          id="woodenSign"
+          class="wooden-sign"
+          src="images/wood.png"
+          alt=""
+  >
+
+  <div class="login-panel">
+
+    <form id="passwordForm" class="password-form">
+
+      <label for="passwordInput">
+        Pelle demands a password
+      </label>
+
+      <input
+              id="passwordInput"
+              type="password"
+              placeholder="Password..."
+              autocomplete="off"
+              enterkeyhint="go"
+              required
+      >
+
+      <p
+              id="passwordMessage"
+              aria-live="polite"
+      ></p>
+
+    </form>
+
+  </div>
+
+</section>
+
+
+<!-- CLAW WARNING -->
+
+<section
+        id="warningScreen"
+        class="screen hidden"
+        aria-label="Pelle's claw warning. Tap to continue."
+>
+
+  <img
+          class="warning-image"
+          src="images/claw.png"
+          alt="Pelle shows his claw."
+  >
+
+</section>
+
+
+<!-- INTRO -->
+
+<section id="introScreen" class="screen hidden">
+
+  <img
+          id="introImage"
+          class="full-image"
+          src="images/2.jpeg"
+          alt=""
+  >
+
+</section>
+
+
+<!-- MAIN SCENE -->
+
+<section id="homeScreen" class="screen hidden">
+
+  <div id="sceneStage" class="scene-stage">
+
+    <!-- All scene objects scale with the background -->
+
+    <div id="sceneFrame" class="scene-frame">
+
+      <img
+              id="sceneBackground"
+              class="scene-background"
+              src="images/background.jpeg"
+              alt=""
+      >
+
+      <img
+              id="catImage"
+              class="cat-image"
+              src="images/cat_background.png"
+              alt=""
+      >
+
+      <img
+              id="reactionImage"
+              class="reaction-image hidden"
+              src="images/angry.png"
+              alt=""
+      >
+
+      <button
+              id="catTarget"
+              class="cat-target"
+              type="button"
+              aria-label="Interact with Pelle"
+      ></button>
+
+      <button
+              id="ribbonTarget"
+              class="ribbon-target"
+              type="button"
+              aria-label="Pull the gift ribbon"
+      ></button>
+
+      <img
+              id="smallSemibot"
+              class="small-semibot hidden"
+              src="images/semibot.png"
+              alt=""
+      >
+
+    </div>
+
+    <!-- Fight is separate from the scene objects -->
+
+    <img
+            id="fightImage"
+            class="fight-image hidden"
+            src="images/fight.png"
+            alt=""
+    >
+
+  </div>
+
+  <p id="sceneHint" class="scene-hint">
+    Try interacting with Pelle... if you dare.
+  </p>
+
+</section>
+
+
+<!-- HALF-OPEN GIFT -->
+
+<section id="revealScreen" class="screen hidden">
+
+  <img
+          class="full-image"
+          src="images/reveal.jpeg"
+          alt=""
+  >
+
+</section>
+
+
+<!-- FULL SEMIBOT REVEAL -->
+
+<section
+        id="giftScreen"
+        class="screen hidden"
+        aria-label="Tap to return to Pelle"
+>
+
+  <img
+          class="full-image semibot-full"
+          src="images/semibot.png"
+          alt="Semibot"
+  >
+
+</section>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
