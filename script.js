@@ -499,12 +499,12 @@ function startPetting() {
  reactionImage.src = imageName;
 }
 function stopPetting() {
-
  clearTimeout(reactionTimer);
+
+ reactionImage.onload = null;
 
  reactionImage.classList.add("hidden");
  catImage.classList.remove("hidden");
-
 }
 /* -------------------------
  POKING
@@ -647,20 +647,29 @@ catTarget.addEventListener("pointerup", () => {
  pointerIsDown = false;
 
  if (pointerMoved) {
-
   stopPetting();
-
  } else {
-
   pokeCat();
  }
+
+ pointerMoved = false;
 });
 
 catTarget.addEventListener("pointercancel", () => {
 
  pointerIsDown = false;
+ pointerMoved = false;
 
  stopPetting();
+});
+catTarget.addEventListener("lostpointercapture", () => {
+
+ if (pointerIsDown || pointerMoved) {
+  pointerIsDown = false;
+  pointerMoved = false;
+
+  stopPetting();
+ }
 });
 
 /* -------------------------
