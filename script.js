@@ -482,7 +482,14 @@ function startPetting() {
  reactionImage.classList.remove("hidden");
 }
 
+function stopPetting() {
 
+ clearTimeout(reactionTimer);
+
+ reactionImage.classList.add("hidden");
+ catImage.classList.remove("hidden");
+
+}
 /* -------------------------
  POKING
 ------------------------- */
