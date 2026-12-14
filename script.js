@@ -315,11 +315,11 @@ function startIntro() {
   },
   {
    src: "images/3.jpeg",
-   duration: 750
+   duration: 600
   },
   {
    src: "images/4.jpeg",
-   duration: 600
+   duration: 845
   },
  ];
 
