@@ -108,9 +108,10 @@ img {
     transform: translateX(-50%) rotate(-2deg);
     transform-origin: top center;
 
-    width: min(
-            140px,
-            calc(var(--image-width) * 0.22)
+    width: clamp(
+            100px,
+            calc(var(--image-width) * 0.22),
+            140px
     );
 
     height: auto;
