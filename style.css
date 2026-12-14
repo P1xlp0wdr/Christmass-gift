@@ -109,9 +109,9 @@ img {
     transform-origin: top center;
 
     width: clamp(
-            100px,
-            calc(var(--image-width) * 0.22),
-            140px
+            120px,
+            calc(var(--image-width) * 0.40),
+            260px
     );
 
     height: auto;
