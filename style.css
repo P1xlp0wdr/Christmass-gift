@@ -504,6 +504,6 @@ background image dimensions.
 
 @media (max-width: 800px) {
     .wooden-sign {
-        width: clamp(65px, 12vw, 110px);
+        width: clamp(160px, 16vw, 150px);
     }
 }
