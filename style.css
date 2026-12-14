@@ -483,9 +483,7 @@ background image dimensions.
 /* -------------------------
  SMALL SCREENS
 ------------------------- */
-
 @media (max-width: 600px) {
-
     .login-panel {
         border-width: 1px;
         border-radius: 5px;
@@ -501,5 +499,11 @@ background image dimensions.
 
     .password-submit {
         padding: 3px;
+    }
+}
+
+@media (max-width: 800px) {
+    .wooden-sign {
+        width: clamp(65px, 12vw, 110px);
     }
 }
