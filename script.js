@@ -472,16 +472,32 @@ function startPetting() {
 
  clearTimeout(reactionTimer);
 
- if (currentScene === "aftermath") {
-  reactionImage.src = "images/cat_aft_happy.png";
- } else {
-  reactionImage.src = "images/happy.png";
+ const imageName = currentScene === "aftermath"
+     ? "images/cat_aft_happy.png"
+     : "images/happy.png";
+
+ // Only hide the normal cat once the happy image is ready.
+ if (reactionImage.src.endsWith(imageName) &&
+     reactionImage.complete &&
+     reactionImage.naturalWidth > 0) {
+
+  catImage.classList.add("hidden");
+  reactionImage.classList.remove("hidden");
+
+  return;
  }
 
- catImage.classList.add("hidden");
- reactionImage.classList.remove("hidden");
-}
+ reactionImage.onload = () => {
+  if (!pointerIsDown || !pointerMoved) {
+   return;
+  }
 
+  catImage.classList.add("hidden");
+  reactionImage.classList.remove("hidden");
+ };
+
+ reactionImage.src = imageName;
+}
 function stopPetting() {
 
  clearTimeout(reactionTimer);
